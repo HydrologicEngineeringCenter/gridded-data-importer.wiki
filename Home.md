@@ -5,10 +5,10 @@ In order to reduce the file I/O the plugin needs to point to the precipitation e
 The plugin will store user preferences in an xml file including:
 
 * Event Start Date Distribution in days from the first day of the year
- * triangular
- * uniform
- * empirical
- * 4 parameter beta
+   * triangular
+   * uniform
+   * empirical
+   * 4 parameter beta
 * user defined dss file containing grid sets
 * Alternative name
 * output data locations
